@@ -21,5 +21,5 @@ Analyse des facteurs influençant la surconsommation électrique à Dakar,
 Dakar Institute of Technology  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sira-dia)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Sirad12)
+
 
